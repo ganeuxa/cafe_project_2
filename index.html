@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>revo COFFEE — Ваш персонализированный кофе</title>
+  <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico" />
+  <link rel="stylesheet" href="styles/style.css" />
+  <link rel="stylesheet" href="styles/mobile.css" media="screen and (max-width: 1024px)">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header__inner">
+        <a href="#home" class="logo">
+          <span class="logo__text">revo COFFEE</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+        </button>
+
+        <nav class="nav" id="mainNav">
+          <ul class="nav__list">
+            <li class="nav__item"><a href="#home" class="nav__link active">Главная</a></li>
+            <li class="nav__item"><a href="#coffee" class="nav__link">Кофе</a></li>
+            <li class="nav__item"><a href="#products" class="nav__link">Продукты</a></li>
+            <li class="nav__item"><a href="#combo" class="nav__link">Комбо Фин-Фе</a></li>
+            <li class="nav__item"><a href="#giftset" class="nav__link">Подарочные наборы</a></li>
+            <li class="nav__item"><a href="#contact" class="nav__link">Контакты</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section id="home" class="hero">
+      <h1 class="hero__title">revo COFFEE</h1>
+      <p class="hero__subtitle">Ваш персонализированный кофе</p>
+    </section>
+
+    <section id="coffee" class="coffee">
+      <h2 class="coffee__title">Кофе</h2>
+      <div class="coffee__base base-coffee">
+        <h3 class="base-coffee__headline">Создайте свою основу</h3>
+        <ul class="base-coffee__list">
+          <li class="base-coffee__item"><strong>Происхождение:</strong> Зёрна арабики высшего качества.</li>
+          <li class="base-coffee__item"><strong>Качество:</strong> Выбор зёрен — настоящее искусство.</li>
+          <li class="base-coffee__item"><strong>Сорта зёрен:</strong> 70 % вкуса чашки кофе определяется происхождением и качеством зелёных зёрен.</li>
+          <li class="base-coffee__item"><strong>Обжарка и помол:</strong> Зёрна тщательно отбираются и обрабатываются по технологиям, разработанным лучшими кофейными мастерами, с соблюдением международных стандартов.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="products" class="products">
+      <h2 class="products__title">Выберите свой любимый вкус</h2>
+      <div class="products__list">
+        <article class="product">
+          <h3 class="product__title">REVO Утро</h3>
+          <p class="product__desc">Сладковатый, мягкий аромат.</p>
+          <p class="product__price">99 000 ₫</p>
+          <button class="product__btn product__btn--buy">Купить сейчас</button>
+          <button class="product__btn product__btn--more">Подробнее</button>
+        </article>
+
+        <article class="product">
+          <h3 class="product__title">REVO Повседневный</h3>
+          <p class="product__desc">Сбалансированный вкус, лёгкая горечь, нотки шоколада.</p>
+          <p class="product__price">85 000 ₫</p>
+          <button class="product__btn product__btn--buy">Купить сейчас</button>
+          <button class="product__btn product__btn--more">Подробнее</button>
+        </article>
+
+        <article class="product product--premium">
+          <h3 class="product__title">REVO Оригинал</h3>
+          <p class="product__desc">Сладкое послевкусие, лёгкая кислинка, минимальная горечь.</p>
+          <p class="product__price">139 000 ₫</p>
+          <button class="product__btn product__btn--buy">Купить сейчас</button>
+          <button class="product__btn product__btn--more">Подробнее</button>
+        </article>
+
+        <article class="product">
+          <h3 class="product__title">REVO Насыщенный</h3>
+          <p class="product__desc">Выразительная горечь, насыщенный вкус, в традициях классики.</p>
+          <p class="product__price">75 000 ₫</p>
+          <button class="product__btn product__btn--buy">Купить сейчас</button>
+          <button class="product__btn product__btn--more">Подробнее</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="giftset" class="giftset">
+      <h2 class="giftset__title">Лучший подарок лучшему другу</h2>
+      <article class="giftset__item">
+        <h3 class="giftset__name">Подарочный набор «Вьетнамский кофе в финке»</h3>
+        <p class="giftset__desc">Идеальный подарок для ценителей кофе...</p>
+        <ul class="giftset__specs">
+          <li class="giftset__spec"><strong>Сорт зёрен:</strong> Fine Robusta Blend</li>
+          <li class="giftset__spec"><strong>Объём заварки:</strong> 700–800 мл</li>
+        </ul>
+        <p class="giftset__price">285 000 ₫</p>
+        <button class="giftset__btn giftset__btn--buy">Купить сейчас</button>
+        <button class="giftset__btn giftset__btn--more">Подробнее</button>
+      </article>
+    </section>
+
+    <section id="combo" class="combo">
+      <h2 class="combo__title">Ваш персонализированный кофе</h2>
+      <h3 class="combo__subtitle">Комбо «Фин-Фе»</h3>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer">
+    <div class="container">
+      <p class="footer__text">© 2025 revo COFFEE. Все права защищены.</p>
+      <p class="footer__text">Свяжитесь с нами</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Наверх">
+    ↑
+  </button>
+
+  <script src="scripts/menu.js"></script>
+</body>
+</html>
